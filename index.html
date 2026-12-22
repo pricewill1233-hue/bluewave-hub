@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BlueWave Hub — discover entertainment stories and products from independent sellers.">
+  <meta name="theme-color" content="#1266d6">
+  <title>BlueWave Hub | Discover More</title>
+  <style>
+    :root{--blue:#1266d6;--deep:#0a3d86;--ink:#14243a;--muted:#64748b;--pale:#edf5ff;--line:#dce7f4;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7faff;line-height:1.55}
+    a{color:inherit;text-decoration:none} button,input{font:inherit} button{cursor:pointer}
+    .topline{background:var(--deep);color:#eaf3ff;text-align:center;padding:7px 14px;font-size:12px}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .nav{max-width:1120px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+    .brand{font-weight:900;font-size:21px;letter-spacing:-.7px;color:var(--deep)}.brand span{color:var(--blue)}
+    nav{display:flex;gap:22px;align-items:center;font-weight:700;font-size:14px}nav a:hover{color:var(--blue)}
+    .menu{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 11px}
+    .hero{background:linear-gradient(120deg,#e8f2ff,#f8fbff 58%,#d9eaff);padding:58px 18px 48px}
+    .hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+    .eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,59px);line-height:1.04;letter-spacing:-2px;margin:12px 0 16px;color:#102d54}
+    .hero p{max-width:580px;color:#53677f;font-size:17px;margin:0 0 24px}
+    .actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;border:0;border-radius:10px;padding:12px 17px;font-weight:800;background:var(--blue);color:white}.btn.secondary{background:white;color:var(--deep);border:1px solid var(--line)}
+    .hero-art{min-height:235px;border-radius:25px;background:linear-gradient(145deg,#0d4fa8,#3b91f2);padding:22px;display:flex;align-items:end;justify-content:center;box-shadow:0 18px 40px #1266d629}
+    .art-card{background:#fff;border-radius:17px;padding:18px;width:100%;max-width:310px;transform:rotate(-3deg);box-shadow:0 12px 28px #082b5b55}
+    .art-card small{color:var(--blue);font-weight:800}.art-card strong{display:block;font-size:23px;line-height:1.1;margin:8px 0}.art-pills{display:flex;gap:6px;flex-wrap:wrap}.art-pills span{background:var(--pale);color:var(--deep);border-radius:20px;padding:5px 9px;font-size:11px;font-weight:700}
+    main{max-width:1120px;margin:auto;padding:38px 18px 60px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}.section-head h2{margin:0;font-size:27px;letter-spacing:-.7px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+    .searchrow{display:flex;gap:10px;margin:18px 0 23px}.searchrow input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;outline:none}.searchrow input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1266d61a}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.tab{border:1px solid var(--line);background:#fff;color:#43556c;border-radius:22px;padding:8px 14px;font-weight:700;font-size:13px}.tab.active{background:var(--deep);border-color:var(--deep);color:white}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 5px 18px #183d6810;display:flex;flex-direction:column}.thumb{height:145px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#d9eaff,#eff6ff)}.thumb.market{background:linear-gradient(135deg,#d8f0ff,#eef8ff)}.cardbody{padding:15px;display:flex;flex-direction:column;flex:1}.tag{font-size:10px;font-weight:900;letter-spacing:.8px;text-transform:uppercase;color:var(--blue)}.card h3{font-size:17px;line-height:1.25;margin:7px 0}.card p{font-size:13px;color:var(--muted);margin:0 0 13px}.meta{font-size:11px;color:#8290a2;margin-top:auto;padding-top:7px}.card .btn{margin-top:12px;text-align:center;font-size:13px;padding:10px}
+    .empty{background:#fff;border:1px dashed var(--line);padding:25px;border-radius:13px;color:var(--muted);text-align:center;grid-column:1/-1}
+    .notice{margin-top:32px;background:#eaf3ff;border:1px solid #d5e7ff;border-radius:15px;padding:20px}.notice h3{margin:0 0 5px;color:var(--deep)}.notice p{margin:0;color:#53677f;font-size:13px}
+    footer{background:#0b2f63;color:#dceaff;padding:28px 18px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#fff}.foot small{color:#b8cce7}
+    .modalback{display:none;position:fixed;inset:0;background:#071b35aa;z-index:10;align-items:center;justify-content:center;padding:18px}.modalback.show{display:flex}.modal{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:22px;box-shadow:0 20px 60px #0004}.modal h3{margin:0 0 8px}.modal p{color:var(--muted);font-size:14px}.close{float:right;border:0;background:#eef4fb;border-radius:8px;padding:6px 10px}
+    @media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero{padding-top:40px}.hero-art{min-height:190px}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:58px;left:0;right:0;background:white;padding:15px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}}
+    @media(max-width:480px){.grid{grid-template-columns:1fr}.thumb{height:125px}.section-head{align-items:flex-start;flex-direction:column}.hero p{font-size:15px}}
+  </style>
+</head>
+<body>
+  <div class="topline">A fresh place to discover stories, ideas and products.</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home">BlueWave<span> Hub</span></a>
+      <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+      <nav id="navLinks"><a href="#home">Home</a><a href="#entertainment">Entertainment</a><a href="#marketplace">Marketplace</a><a href="#about">About</a></nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Discover something new</div>
+        <h1>Stories to enjoy.<br>Finds to explore.</h1>
+        <p>Welcome to BlueWave Hub — a growing online space for entertainment updates and interesting products from independent sellers.</p>
+        <div class="actions"><a class="btn" href="#entertainment">Explore stories</a><a class="btn secondary" href="#marketplace">Browse marketplace</a></div>
+      </div>
+      <div class="hero-art"><div class="art-card"><small>BLUEWAVE HUB / YOUR DAILY DISCOVERY</small><strong>Explore. Enjoy. Connect.</strong><div class="art-pills"><span>Entertainment</span><span>Marketplace</span><span>Community</span></div></div></div>
+    </div>
+  </section>
+
+  <main>
+    <div class="section-head"><div><h2>Explore BlueWave Hub</h2><p>Search stories and sample marketplace listings.</p></div></div>
+    <div class="searchrow"><input id="searchInput" type="search" placeholder="Search stories or products..." aria-label="Search stories or products"></div>
+    <div class="tabs" role="group" aria-label="Filter content">
+      <button class="tab active" data-filter="all">Everything</button>
+      <button class="tab" data-filter="entertainment">Entertainment</button>
+      <button class="tab" data-filter="marketplace">Marketplace</button>
+    </div>
+
+    <section id="entertainment">
+      <div class="section-head"><div><h2>Entertainment</h2><p>Original sample stories to get your site started.</p></div></div>
+      <div class="grid" id="entGrid">
+        <article class="card searchable" data-type="entertainment" data-search="weekend watchlist films entertainment">
+          <div class="thumb">🎬</div><div class="cardbody"><span class="tag">Entertainment</span><h3>How to build a weekend watchlist</h3><p>A simple guide to choosing films and shows that suit your mood and free time.</p><div class="meta">BlueWave editorial · Sample article</div><button class="btn readBtn" data-title="How to build a weekend watchlist" data-copy="Choose a theme, check age ratings, read a short synopsis and make a balanced list. This is a starter sample: replace it with your own researched article before publishing.">Read story</button></div>
+        </article>
+        <article class="card searchable" data-type="entertainment" data-search="music new artists playlists entertainment">
+          <div class="thumb">🎧</div><div class="cardbody"><span class="tag">Entertainment</span><h3>Discovering new music responsibly</h3><p>Ideas for finding new artists, building playlists and supporting the music you enjoy.</p><div class="meta">BlueWave editorial · Sample article</div><button class="btn readBtn" data-title="Discovering new music responsibly" data-copy="Try artist radio, music charts and recommendations from trusted publications. Support artists through official platforms. Replace this sample with your own original research and writing.">Read story</button></div>
+        </article>
+        <article class="card searchable" data-type="entertainment" data-search="creator behind scenes digital creativity">
+          <div class="thumb">📱</div><div class="cardbody"><span class="tag">Digital culture</span><h3>What makes a great online creator?</h3><p>Consistency, creativity and a clear point of view can help creators connect with an audience.</p><div class="meta">BlueWave editorial · Sample article</div><button class="btn readBtn" data-title="What makes a great online creator?" data-copy="Great creators understand their audience, publish useful or entertaining original work, and interact respectfully. Add examples and sources you have checked before publishing.">Read story</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="marketplace" style="margin-top:42px">
+      <div class="section-head"><div><h2>Marketplace</h2><p>Example listings. These are demonstrations, not real offers.</p></div></div>
+      <div class="grid" id="marketGrid">
+        <article class="card searchable" data-type="marketplace" data-search="handmade tote bag accessories sample">
+          <div class="thumb market">👜</div><div class="cardbody"><span class="tag">Accessories · Demo</span><h3>Everyday tote bag</h3><p>A sample listing showing how a seller's product could appear.</p><div class="meta">Demo seller · Price not set</div><button class="btn contactBtn" data-title="Everyday tote bag">Listing details</button></div>
+        </article>
+        <article class="card searchable" data-type="marketplace" data-search="phone stand technology sample">
+          <div class="thumb market">📱</div><div class="cardbody"><span class="tag">Technology · Demo</span><h3>Adjustable phone stand</h3><p>A sample listing for a useful desk accessory.</p><div class="meta">Demo seller · Price not set</div><button class="btn contactBtn" data-title="Adjustable phone stand">Listing details</button></div>
+        </article>
+        <article class="card searchable" data-type="marketplace" data-search="notebook stationery school sample">
+          <div class="thumb market">📓</div><div class="cardbody"><span class="tag">Stationery · Demo</span><h3>Study notebook set</h3><p>A sample listing for stationery and study supplies.</p><div class="meta">Demo seller · Price not set</div><button class="btn contactBtn" data-title="Study notebook set">Listing details</button></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="notice" id="about"><h3>About BlueWave Hub</h3><p>BlueWave Hub is a new independent project. We share original entertainment content and aim to connect visitors with sellers. Marketplace items shown here are placeholders. No purchases, payments, seller accounts or orders are processed by this demo website yet.</p></div>
+  </main>
+
+  <footer><div class="foot"><div><strong>BlueWave Hub</strong><br><small>Discover. Enjoy. Connect.</small></div><small>© <span id="year"></span> BlueWave Hub · Built as a starter website.</small></div></footer>
+
+  <div class="modalback" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal"><button class="close" id="closeModal">Close ✕</button><h3 id="modalTitle">Details</h3><p id="modalText"></p></div>
+  </div>
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const cards = [...document.querySelectorAll('.searchable')];
+    const tabs = [...document.querySelectorAll('.tab')];
+    let activeFilter = 'all';
+    function updateCards(){
+      const q = searchInput.value.trim().toLowerCase();
+      cards.forEach(card=>{
+        const typeMatch = activeFilter === 'all' || card.dataset.type === activeFilter;
+        const text = (card.dataset.search + ' ' + card.innerText).toLowerCase();
+        card.style.display = typeMatch && text.includes(q) ? '' : 'none';
+      });
+    }
+    searchInput.addEventListener('input', updateCards);
+    tabs.forEach(tab=>tab.addEventListener('click',()=>{
+      activeFilter = tab.dataset.filter;
+      tabs.forEach(t=>t.classList.toggle('active',t===tab));
+      updateCards();
+    }));
+    const back = document.getElementById('modalBack');
+    function showModal(title,copy){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=copy;back.classList.add('show');}
+    document.querySelectorAll('.readBtn').forEach(btn=>btn.addEventListener('click',()=>showModal(btn.dataset.title,btn.dataset.copy)));
+    document.querySelectorAll('.contactBtn').forEach(btn=>btn.addEventListener('click',()=>showModal(btn.dataset.title,'This is a demonstration listing. It is not available for purchase. Before publishing a real listing, add the seller’s permission, accurate price, product details and a safe contact method.')));
+    document.getElementById('closeModal').addEventListener('click',()=>back.classList.remove('show'));
+    back.addEventListener('click',e=>{if(e.target===back)back.classList.remove('show')});
+    document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+    document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
